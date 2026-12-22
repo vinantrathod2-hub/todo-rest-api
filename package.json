@@ -1,0 +1,20 @@
+{
+  "name": "todo-rest-api",
+  "version": "1.0.0",
+  "description": "A small in-memory to-do list REST API built with Express and body-parser",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "todo",
+    "crud"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2"
+  }
+}
